@@ -5,6 +5,7 @@ Skills for Claude Code and other coding agents. They install with the [skills](h
 | Skill | What it does |
 | --- | --- |
 | [linuxserver-dockerfiles](skills/linuxserver-dockerfiles/SKILL.md) | Writes new Dockerfiles in the layout of [linuxserver.io](https://www.linuxserver.io): their base image, s6 services, `PUID` and `PGID`, and all state in `/config`. Covers the non-root and read-only modes too. Not made by linuxserver.io. |
+| [luminoso-architecture-review](skills/luminoso-architecture-review/SKILL.md) | Audits a codebase's architecture, or how it uses a framework. Shows the findings as a page with numbered items to tick, then writes one ticket from your picks. Changes no code. Starts only when you type its name. |
 
 ## Install
 
